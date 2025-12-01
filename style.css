@@ -1,0 +1,77 @@
+.indextitle {
+    background-color: yellow; 
+    text-align: center; 
+    padding: 10px;
+    color: orange;
+}
+
+.favoritestitle {
+    color: red;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#favoritessubtitle{
+    color: blueviolet;
+}
+
+.hobbiestitle, .traveltitle {
+    color: crimson;
+}
+
+body {
+    text-align: center;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+}
+
+h1 {
+    position:sticky;
+    top:10px;
+}
+
+#hobbiesbody {
+    background-color: blueviolet;
+}
+
+#indexbody {
+    background-color: deepskyblue;
+}
+
+#travelbody {
+    background-color: coral;
+}
+
+#favoritesbody {
+    background-color: black;
+}
+
+li,ol {
+    color: cadetblue;
+}
+
+#picturas {
+    width: 200px;
+    height: 200px;
+    position: relative;
+    transform: translate(5,5);
+    top: 25px;
+}
+
+#picturasy {
+    width: 200px;
+    height: 200px;
+    position: relative;
+    transform: translate(5,5);
+    top: 25px;
+}
+
+#picturaso {
+    width: 200px;
+    height: 200px;
+    position: relative;
+    transform: translate(5,5);
+    top: 25px;
+}
